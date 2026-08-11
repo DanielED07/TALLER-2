@@ -23,6 +23,7 @@ app.config.suppress_callback_exceptions = True
 def load_data():
     # To do: Completar la función 
     # Nueva rama
+    # Nuevo cambio
     data = pd.read_csv("datos_energia.csv")
     data['time'] = pd.to_datetime(data['time'])
     data.set_index('time', inplace=True)
